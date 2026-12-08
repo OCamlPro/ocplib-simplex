@@ -1,13 +1,13 @@
 (tests
  (names
-   solveEmpty
-   standalone_minimal_maximization
-   standalone_minimal
-   standalone_test_strict_bounds)
+  solveEmpty
+  standalone_minimal_maximization
+  standalone_minimal
+  standalone_test_strict_bounds)
  (modules
-   simplex
-   solveEmpty
-   standalone_minimal_maximization
-   standalone_minimal
-   standalone_test_strict_bounds)
+  simplex
+  solveEmpty
+  standalone_minimal_maximization
+  standalone_minimal
+  standalone_test_strict_bounds)
  (libraries ocplib-simplex zarith))
